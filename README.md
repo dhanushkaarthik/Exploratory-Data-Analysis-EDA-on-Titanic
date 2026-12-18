@@ -40,7 +40,7 @@ Run all cells from top to bottom. The notebook contains the full analysis and cr
 
 ## Project structure
 ```text
-CodeAlpha_Task2_Titanic_EDA/
+Titanic_EDA/
 ├── analysis.py
 ├── requirements.txt
 ├── README.md
