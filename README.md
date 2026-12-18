@@ -1,4 +1,4 @@
-# CodeAlpha – Project 01: Exploratory Data Analysis (EDA) on Titanic
+Project 01: Exploratory Data Analysis (EDA) on Titanic
 
 ## Project overview
 This beginner-level project uses Pandas to inspect, clean, group, and summarize the classic Titanic passenger dataset. It follows the supplied learner guide: write three questions first; inspect with `shape`, `head()`, `info()`, and `describe()`; inspect missing values and duplicates; explain cleaning decisions; compare survival by sex, passenger class, and age band; and write numerical findings.
